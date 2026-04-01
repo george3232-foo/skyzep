@@ -271,4 +271,4 @@ CMS_SESSION_SECRET=your_secret
 
 ## License
 
-This project is proprietary. All rights reserved.
+This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.

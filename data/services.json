@@ -1,0 +1,26 @@
+[
+  {
+    "id": "jets",
+    "title": "Private Jets",
+    "subtitle": "Aviation Excellence",
+    "description": "Access the world's finest private aircraft with bespoke charter solutions tailored to your schedule, comfort, and privacy.",
+    "image": "/images/services/jet.jpg",
+    "features": ["Charter Flights", "Empty Leg Deals", "Group Charters", "Helicopter Transfers", "VIP Airport Services"]
+  },
+  {
+    "id": "yachts",
+    "title": "Luxury Yachts",
+    "subtitle": "Nautical Splendor",
+    "description": "Explore the world's most breathtaking coastlines aboard a curated selection of premium crewed yachts.",
+    "image": "/images/services/yacht.jpg",
+    "features": ["Day Charters", "Weekly Voyages", "Event Yachts", "Crewed Yachts", "Expedition Vessels"]
+  },
+  {
+    "id": "villas",
+    "title": "Premium Villas",
+    "subtitle": "Exclusive Retreats",
+    "description": "Discover handpicked luxury villas and private estates in the world's most coveted destinations.",
+    "image": "/images/services/villa.jpg",
+    "features": ["Beachfront Villas", "Mountain Retreats", "City Penthouses", "Private Islands", "Estate Properties"]
+  }
+]

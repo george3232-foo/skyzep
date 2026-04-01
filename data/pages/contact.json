@@ -1,0 +1,18 @@
+{
+  "hero": {
+    "image": "/images/destinations/monaco.jpg",
+    "imageAlt": "Contact SkyZep",
+    "eyebrow": "Contact Us",
+    "heading": "Begin Your Journey",
+    "subheading": "Your extraordinary experience starts with a single conversation."
+  },
+  "formSection": {
+    "eyebrow": "Inquiry Form",
+    "heading": "Request a Consultation",
+    "description": "Share your vision and our team will craft a bespoke experience tailored to your preferences."
+  },
+  "contactInfo": {
+    "heading": "Get in Touch",
+    "description": "Our concierge team is available around the clock to assist with your luxury travel needs. Reach out through any channel below."
+  }
+}

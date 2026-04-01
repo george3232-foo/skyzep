@@ -1,0 +1,7 @@
+[
+  { "title": "Event Planning", "description": "Bespoke events in extraordinary venues worldwide.", "icon": "sparkles" },
+  { "title": "Security & Protection", "description": "Discreet executive protection and risk assessment.", "icon": "shield" },
+  { "title": "Personal Chef", "description": "World-class private chefs for any occasion.", "icon": "utensils" },
+  { "title": "Ground Transportation", "description": "Luxury vehicles and chauffeur services globally.", "icon": "car" },
+  { "title": "Wellness & Spa", "description": "Exclusive spa treatments and wellness retreats.", "icon": "plane" }
+]

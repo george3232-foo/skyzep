@@ -1,0 +1,35 @@
+{
+  "hero": {
+    "image": "/images/hero/hero-jet.jpg",
+    "imageAlt": "Private jet luxury travel",
+    "eyebrow": "Ultra-Premium Concierge",
+    "tagline": "Where Extraordinary Journeys Begin",
+    "ctaLabel": "Request a Consultation",
+    "ctaLink": "/contact"
+  },
+  "aboutSnippet": {
+    "image": "/images/about/about-story.jpg",
+    "imageAlt": "Luxury travel experience",
+    "eyebrow": "About SkyZep",
+    "heading": "A Legacy of Extraordinary Service",
+    "paragraph1": "Founded with a singular vision — to redefine luxury travel for the world's most discerning individuals — SkyZep has become the trusted concierge partner for ultra-high-net-worth clients across the globe.",
+    "paragraph2": "Every journey we craft is a testament to our unwavering commitment to discretion, excellence, and the art of personalized service.",
+    "ctaLabel": "Learn More About Us",
+    "ctaLink": "/about"
+  },
+  "servicesPreview": {
+    "sectionLabel": "Our Services",
+    "sectionTitle": "Curated Luxury, Delivered Flawlessly",
+    "sectionDescription": "From private aviation to secluded villas, we orchestrate extraordinary experiences for the world's most discerning individuals.",
+    "ctaText": "Discover More"
+  },
+  "cta": {
+    "eyebrow": "Begin Your Journey",
+    "heading": "Ready to Experience the Extraordinary?",
+    "description": "Let us craft a bespoke journey tailored to your every desire. Your extraordinary experience begins with a single conversation.",
+    "primaryCtaLabel": "Request a Consultation",
+    "primaryCtaLink": "/contact",
+    "secondaryCtaLabel": "Explore Services",
+    "secondaryCtaLink": "/services"
+  }
+}

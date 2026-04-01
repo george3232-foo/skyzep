@@ -1,0 +1,11 @@
+{
+  "headings": {
+    "navigation": "Navigation",
+    "contact": "Contact",
+    "followUs": "Follow Us"
+  },
+  "legalLinks": [
+    { "label": "Privacy Policy", "href": "#" },
+    { "label": "Terms of Service", "href": "#" }
+  ]
+}

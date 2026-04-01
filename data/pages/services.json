@@ -1,0 +1,28 @@
+{
+  "hero": {
+    "image": "/images/hero/hero-yacht.jpg",
+    "imageAlt": "Luxury yacht services",
+    "eyebrow": "SkyZep Services",
+    "heading": "Our Services",
+    "subheading": "Bespoke luxury experiences crafted for the world's most discerning individuals."
+  },
+  "additionalServicesSection": {
+    "sectionLabel": "Also Available",
+    "sectionTitle": "Beyond the Horizon",
+    "sectionDescription": "Our concierge extends far beyond travel, offering a complete suite of luxury lifestyle services."
+  },
+  "processSection": {
+    "sectionLabel": "Our Process",
+    "sectionTitle": "Seamless from Start to Finish",
+    "sectionDescription": "Four simple steps to your extraordinary experience."
+  },
+  "cta": {
+    "eyebrow": "Begin Your Journey",
+    "heading": "Ready to Experience the Extraordinary?",
+    "description": "Let us craft a bespoke journey tailored to your every desire. Your extraordinary experience begins with a single conversation.",
+    "primaryCtaLabel": "Request a Consultation",
+    "primaryCtaLink": "/contact",
+    "secondaryCtaLabel": "Explore Services",
+    "secondaryCtaLink": "/services"
+  }
+}

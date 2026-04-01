@@ -1,0 +1,14 @@
+{
+  "serviceOptions": [
+    "Private Jet Charter",
+    "Yacht Charter",
+    "Villa Rental",
+    "Event Planning",
+    "Full Concierge Package",
+    "Other"
+  ],
+  "successMessage": {
+    "heading": "Inquiry Received",
+    "message": "Thank you for your interest in SkyZep. A member of our concierge team will be in touch within 24 hours."
+  }
+}

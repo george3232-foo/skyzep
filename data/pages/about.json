@@ -1,0 +1,31 @@
+{
+  "hero": {
+    "image": "/images/about/about-story.jpg",
+    "imageAlt": "SkyZep luxury experience",
+    "eyebrow": "About SkyZep",
+    "heading": "Our Story",
+    "subheading": "A legacy built on discretion, excellence, and the relentless pursuit of perfection."
+  },
+  "ourStory": {
+    "eyebrow": "Who We Are",
+    "heading": "Redefining Luxury Travel Since 2016",
+    "image": "/images/services/jet-interior.jpg",
+    "imageAlt": "Luxury jet interior",
+    "paragraph1": "SkyZep was born from a simple yet profound belief: that the world's most extraordinary experiences should be accessible to those who demand nothing less than perfection.",
+    "paragraph2": "Founded by a team of seasoned luxury travel professionals, we recognized that ultra-high-net-worth individuals required more than a travel agency — they needed a trusted partner who understood the nuances of discretion, the importance of personalization, and the art of making the impossible possible.",
+    "paragraph3": "Today, SkyZep serves a select clientele of over 500 distinguished individuals and families across the globe, orchestrating everything from private jet charters to exclusive villa experiences, always with the same unwavering commitment to excellence that has defined us from day one."
+  },
+  "valuesSection": {
+    "sectionLabel": "Our Values",
+    "sectionTitle": "The Principles That Guide Us"
+  },
+  "cta": {
+    "eyebrow": "Begin Your Journey",
+    "heading": "Ready to Experience the Extraordinary?",
+    "description": "Let us craft a bespoke journey tailored to your every desire. Your extraordinary experience begins with a single conversation.",
+    "primaryCtaLabel": "Request a Consultation",
+    "primaryCtaLink": "/contact",
+    "secondaryCtaLabel": "Explore Services",
+    "secondaryCtaLink": "/services"
+  }
+}

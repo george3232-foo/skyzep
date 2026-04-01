@@ -1,0 +1,6 @@
+[
+  { "number": "01", "title": "Consultation", "description": "We begin with an in-depth conversation to understand your preferences, requirements, and vision.", "icon": "message-circle" },
+  { "number": "02", "title": "Curation", "description": "Our team handpicks the finest options tailored to your specific needs and presents them for your consideration.", "icon": "search" },
+  { "number": "03", "title": "Confirmation", "description": "Once you've selected your preferences, we handle every detail of the booking and logistics.", "icon": "check-circle" },
+  { "number": "04", "title": "Experience", "description": "Arrive and enjoy a flawless, extraordinary experience with our team available around the clock.", "icon": "sparkles" }
+]

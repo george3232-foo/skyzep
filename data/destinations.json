@@ -1,0 +1,18 @@
+[
+  {
+    "name": "Dubai",
+    "image": "/images/destinations/monaco.jpg"
+  },
+  {
+    "name": "Monaco",
+    "image": "/images/destinations/dubai.jpg"
+  },
+  {
+    "name": "Maldives",
+    "image": "/images/destinations/maldives.jpg"
+  },
+  {
+    "name": "Santorini",
+    "image": "/images/destinations/santorini.jpg"
+  }
+]
